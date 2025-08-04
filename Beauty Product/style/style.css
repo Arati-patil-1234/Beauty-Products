@@ -1,0 +1,438 @@
+body{
+	background-image: url(../images/sp1.jpg);
+	background-size: 100% 800px;
+	padding: 0%;
+	margin: 0%;
+	background-attachment: fixed;
+}
+
+/*start home page nav coding*/
+nav{
+	width: 100%;
+	height: 260px;
+	background-color:rgba(0,0,0,0.8);
+	float: left;
+	box-sizing: border-box;
+	padding: 30px;
+}
+#welcome{
+	font-size: 80px;
+	color: white;
+	text-align: center;
+	padding: 0%;
+	margin: 0%;
+}
+#menu{
+	width: 750px;
+	height: 70px;
+	box-sizing: border-box;
+	margin-top: 10px;
+}
+#nav-item{
+	width: 20%;
+	height: 70px;
+	border-width: 2px;
+	border-color: white;
+	border-style: solid;
+	box-sizing: border-box;
+	text-align: center;
+}
+a{
+	color: white;
+	text-decoration: none;
+	font-family: sans-serif;
+	font-size: 21px;
+}
+/*end home page nav coding*/
+
+/*start home page section coding*/
+#home_section{
+	width: 700px;
+	height: 477px;
+	box-sizing: border-box;
+	float: right;
+	background-color:rgba(0,0,0,0.8);
+}
+#logo{
+	width: 180px;
+	height: 180px;
+	box-sizing: border-box;
+	border-width: 5px;
+	border-style: solid;
+	border-color: white;
+	margin-left: 150px;
+	margin-top: 90px;
+}
+#logo-text{
+	margin: 0%;
+	padding: 0%;
+	font-family: Verdana;
+	color: white;
+	font-size: 160px;
+	margin-top: -20px;
+}
+#domain{
+	margin: 0%;
+	padding: 0%;
+	color: white;
+	font-family: Verdana;
+	font-size: 40px;
+	text-align: center;
+	margin-left: 150px;
+
+}
+/*end home page section coding*/
+
+/*start login page nav coding*/
+#domain_name{
+	margin: 0;
+	padding: 0;
+	color: white;
+	text-align: center;
+	font-size: 60px;
+	font-family: sans-serif;
+}
+/*end login page nav coding*/
+
+/*start login page section coding*/
+fieldset{
+	width: 380px;
+	height: 250px;
+	border-width: 3px;
+	border-style: solid;
+	border-color: white;
+	margin-left: 120px;
+	padding: 25px;
+}
+#login_section{
+	width: 700px;
+	height: 477px;
+	box-sizing: border-box;
+	float: right;
+	background-color:rgba(0,0,0,0.8);
+	padding: 40px;
+}
+legend{
+	font-family: century gothic;
+	color: white;
+	font-size: 30px;
+	font-weight: bold;
+}
+#login_form{
+	font-family: century gothic;
+	color: white;
+	font-size: 22px;
+}
+#Username{
+	width: 100%;
+	height: 20px;
+	background-color: inherit;
+	border: none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	margin-top: 5px;
+	color: white;
+	font-size: 17px;
+	margin-bottom: 20px;
+}
+#password{
+	width: 100%;
+	height: 20px;
+	background-color: inherit;
+	border: none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	margin-top: 5px;
+	color: white;
+	font-size: 17px;
+}
+#login_btn{
+	width: 130px;
+	height: 35px;
+	float:right;
+	margin-top: 10px;
+	background-color: inherit;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	color: white;
+	font-family: century gothic;
+	font-size: 18px;
+}
+#signup_form{
+	font-family: century gothic;
+	color: white;
+	font-size: 22px;
+}
+#name_sign{
+	width: 100%;
+	height: 20px;
+	background-color: inherit;
+	border: none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	margin-top: 5px;
+	color: white;
+	font-size: 17px;
+	margin-bottom: 20px;
+}
+#signup_password{
+	width: 100%;
+	height: 20px;
+	background-color: inherit;
+	border: none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	margin-top: 5px;
+	color: white;
+	font-size: 17px;
+}
+#signup_btn{
+	width: 130px;
+	height: 35px;
+	float:right;
+	margin-top: 10px;
+	background-color: inherit;
+	border-width: 1px;
+	border-style: solid;
+	border-color: white;
+	color: white;
+	font-family: century gothic;
+	font-size: 18px;
+}
+/*end login page section coding*/
+
+/*start contact page section coding*/
+#contact{
+	font-size: 20px;
+	color: white;
+	font-style: normal;
+	font-family: century gothic;
+	line-height: 40px;
+}
+/*end contact page section coding*/
+
+/*start Product page section coding*/
+#product_section{
+	width: 100%;
+	height: 2900px;
+	float: left;
+	box-sizing: border-box;
+}
+#brands{
+	width: 100%;
+	height: 400px;
+	background-color: rgba(255,255,255,0.8);
+	float: left;
+	box-sizing: border-box;
+}
+#brand_heading{
+	text-align: center;
+	font-family: century gothic;
+	font-size: 40px;
+}
+#brand_pic{
+	width: 200px;
+	height: 80px;
+	float: left;
+	box-sizing: border-box;
+	border-width: 3px;
+	border-style: solid;
+	border-color: black;
+	margin: 51px;
+	margin-top: 10px;
+	background-color: white;
+
+}
+#search{
+	width: 60%;
+	height: 50px;
+	box-sizing: border-box;
+	float:left;
+	margin-left: 20%;
+	margin-right: 20%;
+	margin-top: 20px;
+	border: none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #ccc;
+	font-size: 18px;
+	padding: 10px;
+	background-image: url(../images/search1.jfif);
+	background-size: 30px 30px;
+	background-repeat: no-repeat;
+	background-position: right;
+}
+
+#Lorear_products{
+	width: 100%;
+	height: 500px;
+	float: left;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.8);
+}
+#Lorear{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+#Lorear_products_pic{
+	width: 240px;
+	height: 250px;
+	border-left: 2px;
+	border-style: solid;
+	border-color: white;
+	float: left;
+	box-sizing: border-box;
+	margin: 25px;
+}
+
+
+#Pantene_products{
+	width: 100%;
+	height: 500px;
+	float: left;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.8);
+}
+#Pantene{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+#Pantene_products_pic{
+	width: 240px;
+	height: 250px;
+	border-left: 2px;
+	border-style: solid;
+	border-color: white;
+	float: left;
+	box-sizing: border-box;
+	margin: 25px;
+}
+
+#beauty_Pro_products{
+	width: 100%;
+	height: 500px;
+	float: left;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.8);
+}
+#beauty_Pro{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+#beauty_Pro_products_pic{
+	width: 240px;
+	height: 250px;
+	border-left: 2px;
+	border-style: solid;
+	border-color: white;
+	float: left;
+	box-sizing: border-box;
+	margin: 25px;
+}
+
+#lancomk_products{
+	width: 100%;
+	height: 500px;
+	float: left;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.8);
+}
+#lancomk{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+#lancomk_products_pic{
+	width: 240px;
+	height: 250px;
+	border-left: 2px;
+	border-style: solid;
+	border-color: white;
+	float: left;
+	box-sizing: border-box;
+	margin: 25px;
+}
+#beauty_products{
+	width: 100%;
+	height: 500px;
+	float: left;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.8);
+}
+#beauty{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+#beauty_products_pic{
+	width: 240px;
+	height: 250px;
+	border-left: 2px;
+	border-style: solid;
+	border-color: white;
+	float: left;
+	box-sizing: border-box;
+	margin: 25px;
+}
+#product_name{
+	color: white;
+	text-align: center;
+	font-family: sans-serif;
+	font-size: 18px;
+	padding: 0%;
+	margin: 0%;
+	margin-top: 7px;
+}
+#product_price{
+	padding: 0;
+	margin: 0;
+	color: white;
+	margin: 8px;
+	font-family: sans-serif;
+	float: left;
+}
+#buy{
+	padding: 0;
+	margin: 0;
+	color: white;
+	margin: 8px;
+	font-family: sans-serif;
+	float: right;
+
+}
+#Price{
+	width: 18px;
+	height: 18px;
+	padding-top: 5px;
+}
+#shop{
+	width: 20px;
+	height: 20px;
+	padding-right: 5px;
+} 
+/*end Product page section coding*/
+
+footer{
+	width: 100%;
+	height: 60px;
+	box-sizing: border-box;
+	float: left;
+	background-color: rgba(255,255,255,0.8);
+	text-align: center;
+}
+
+
+
